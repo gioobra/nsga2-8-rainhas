@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# uv
+.python-version
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+
+# Resultados gerados (as figuras finais dos slides podem ser versionadas à mão)
+resultados/*
+!resultados/.gitkeep
