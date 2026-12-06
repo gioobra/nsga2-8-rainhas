@@ -15,6 +15,5 @@ venv/
 .idea/
 .DS_Store
 
-# Resultados gerados (as figuras finais dos slides podem ser versionadas à mão)
-resultados/*
-!resultados/.gitkeep
+# Resultados: versiona a tabela e as figuras; as execuções brutas (~4 MB) são regeneráveis
+resultados/execucoes.json
