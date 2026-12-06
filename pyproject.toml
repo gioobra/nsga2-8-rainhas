@@ -9,6 +9,7 @@ dependencies = [
     "pymoo>=0.6.2,<0.7",
     "numpy>=2.0",
     "matplotlib>=3.9",
+    "scipy>=1.13",
 ]
 
 [build-system]
@@ -17,3 +18,8 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["rainhas"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
